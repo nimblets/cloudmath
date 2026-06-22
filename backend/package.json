@@ -9,7 +9,7 @@
     "dev": "node --watch server.js"
   },
   "dependencies": {
-    "express": "^4.22.1",
+    "express": "^4.22.2",
     "cors": "^2.8.5"
   }
 }
